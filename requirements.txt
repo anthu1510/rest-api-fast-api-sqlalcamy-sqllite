@@ -1,4 +1,5 @@
 python-dotenv
 fastapi[standard]
+pwdlib[argon2]
 PyJWT
 SQLAlchemy

@@ -27,6 +27,7 @@ def get_user_by_id(id: int, db: Session = Depends(get_db)):
 @router.post("/", response_model=UserResponse)
 def create_user(user: UserCreate, db: Session = Depends(get_db)):
     db_user = UserModal(**user.dict())
+    db_user.password_hashed()
     db.add(db_user)
     db.commit()
     db.refresh(db_user)
