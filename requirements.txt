@@ -3,3 +3,6 @@ fastapi[standard]
 pwdlib[argon2]
 PyJWT
 SQLAlchemy
+pytest
+httpx 
+pytest-asyncio
